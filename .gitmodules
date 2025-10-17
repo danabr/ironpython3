@@ -1,4 +1,4 @@
 [submodule "Src/DLR"]
 	path = src/dlr
-	url = https://github.com/IronLanguages/dlr
-	branch = main
+	url = https://github.com/danabr/dlr.git
+	branch = gh-1182-stack-overflow
